@@ -14,7 +14,13 @@
 
 ## Commits
 - Each commit on your branch should address a single issue. A branch can address multiple issues but generally it is a bad idea to address multiple complex issues. These should be split into separate branches. This way you will reduce the likelihood of merge conflicts. 
-- Commit messages [should be meaningful](http://chris.beams.io/posts/git-commit/). The first line is the most important and should summarize when your commit actually does. **It should also include the issue the commit is addressing** in the following format (note this format is strict as github requires them) ```<commit title> (resolves #<issue number>)```. For example ```Adds release plan document (resolves #1)```. This is important because it allows github to link the commit to the issue. The issue is then auto resolved once the commit is merged. Also if we need to look through how an issue was resolved in the future adding this string will save a lot of time.
+- Commit messages [should be meaningful](http://chris.beams.io/posts/git-commit/). The first line is the most important and should summarize when your commit actually does. **It should also include the issue the commit is addressing** in the following format (note this format is strict as GitHub requires them to link issues with commits) ```<commit title> (resolves #<issue number>)```. For example ```Adds release plan document (resolves #1)```. This is important because it allows GitHub to link the commit to the issue. The issue is then auto resolved once the commit is merged. Also if we need to look through how an issue was resolved in the future adding this string will save a lot of time.
+- The first line should be followed by an empty line if you have more to say. For example 
+```
+Adds feature x (resolves #17)
+
+This feature will help y do z.
+```
 - When your code is ready for merging [squash your commits](https://ariejan.net/2011/07/05/git-squash-your-latests-commits-into-one/) into a single commit per each issue that your branch addresses. 
 For example:
 ```
